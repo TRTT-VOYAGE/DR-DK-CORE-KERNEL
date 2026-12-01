@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DR-DK Core Kernel — Memory & Decision Log</title>
+  <style>
+    :root{color-scheme:dark;--pink:#E98BAF;--rose:#B77991;--gold:#D6A542;--midnight:#11152D;--white:#FFFFFF}
+    body{margin:0;padding:2rem;font:16px/1.6 system-ui,sans-serif;background:var(--midnight);color:var(--white)}
+    main{max-width:900px;margin:auto}h1{color:var(--gold)}h2{color:var(--pink)}a{color:var(--gold)}
+    article{border:1px solid var(--rose);border-radius:12px;padding:1.25rem;margin:1rem 0}
+    .status{color:var(--gold);font-weight:700}
+  </style>
+</head>
+<body>
+<main>
+  <h1>DR-DK Core Kernel</h1>
+  <p>Append-only project decision log for the DR-DK SOVEREIGN AI OS.</p>
+  <article>
+    <h2>2026-12-01 — Owner-approved repository blueprint</h2>
+    <p><strong>Decision:</strong> Establish DR-DK-CORE-KERNEL as the shared policy, command-validation, task-state, and audit layer.</p>
+    <p><strong>Repository:</strong> <a href="https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL">TRTT-VOYAGE/DR-DK-CORE-KERNEL</a></p>
+    <p><strong>Branch:</strong> <code>feature/dr-dk-core-kernel-blueprint-20261201</code></p>
+    <p><strong>Deliverables:</strong> README mission/status and <code>docs/CORE-KERNEL-BLUEPRINT.md</code>.</p>
+    <p><strong>Boundary:</strong> Documentation only. Runtime automation and cross-repository execution are not implemented or verified. No default-branch write or merge.</p>
+    <p class="status">Verification: read-back pending; PR pending.</p>
+  </article>
+  <article>
+    <h2>2026-12-01 — PR created and read-back verified</h2>
+    <p><strong>Pull request:</strong> <a href="https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL/pull/1">PR #1 — Define the DR-DK Core Kernel blueprint</a></p>
+    <p><strong>State:</strong> OPEN; not merged. Latest GitHub snapshot reports mergeable.</p>
+    <p><strong>Read-back:</strong> All four changed files were fetched again from the feature branch and confirmed.</p>
+    <p><strong>Tests:</strong> NOT TESTED — documentation-only. Runtime automation: NOT VERIFIED.</p>
+  </article>
+  <article>
+    <h2>Final PR snapshot correction</h2>
+    <p>Latest checked PR #1 remains OPEN and unmerged. Head SHA: <code>31722c4e41c49f8878c64c7ed4e69dea1e036288</code>.</p>
+    <p>GitHub returned <strong>mergeable=false</strong> in the latest snapshot; recheck before merge. Automated tests remain NOT TESTED.</p>
+  </article>
+
+  <article>
+    <h2>2026-12-01 — First executable Core Kernel foundation</h2>
+    <p><strong>Trigger:</strong> Owner requested tangible implementation so the project stands at least 1%.</p>
+    <p><strong>Implemented:</strong> Pure Python command parser, numeric actor-ID policy check, explicit repository allowlist, deterministic dry-run planner/idempotency key, task-state transition guard, unit tests, GitHub Actions test workflow, and initial threat model.</p>
+    <p><strong>Files:</strong> <code>kernel/core.py</code>, <code>kernel/__init__.py</code>, <code>tests/test_core.py</code>, <code>.github/workflows/kernel-tests.yml</code>, <code>docs/THREAT-MODEL.md</code>, README, and blueprint.</p>
+    <p><strong>Safety:</strong> <code>/drdk run</code> disabled. No webhook authentication, persistent ledger, provider adapter, cross-repository execution, merge, publish, or production runtime.</p>
+    <p><strong>PR:</strong> <a href="https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL/pull/1">PR #1</a> — same feature branch; owner merge required.</p>
+    <p class="status">Implementation files created. Automated test workflow and full read-back: pending verification.</p>
+  </article>
+
+  <article>
+    <h2>2026-12-01 — Implementation verification</h2>
+    <p><strong>Read-back:</strong> All nine changed paths fetched from the feature branch.</p>
+    <p><strong>Local unit tests:</strong> <span class="status">PASS — 16 tests, 0 failures.</span></p>
+    <p><strong>GitHub Actions:</strong> NOT VERIFIED — no PR-triggered run was returned by the available workflow-run lookup; workflow file itself is present.</p>
+    <p><strong>PR #1:</strong> OPEN and unmerged. Production/end-to-end automation remains NOT VERIFIED.</p>
+  </article>
+</main>
+</body>
+</html>
