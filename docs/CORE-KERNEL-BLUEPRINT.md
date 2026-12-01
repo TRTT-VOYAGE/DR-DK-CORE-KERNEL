@@ -193,3 +193,18 @@ This repository currently contains only its starter README before this blueprint
 - Reason: it can provide one consistent trust, command, scope, and audit policy to later TRTT tools without embedding platform-specific automation in every repository.
 - First delivery: architecture blueprint and product boundary.
 - Deferred: code, Actions workflow, cross-repository fan-out, and provider integrations until contracts and tests exist.
+
+
+## 13. Phase 1 implementation snapshot — 2026-12-01
+
+The first executable foundation has been added on the feature branch:
+
+- `kernel/core.py`: strict command parser, numeric actor-ID authorization, explicit repository allowlist check, deterministic no-side-effect planner, idempotency key, and guarded task-state transitions.
+- `tests/test_core.py`: unit coverage for valid/invalid commands, disabled execution, spoofed actor IDs, unsupported providers, out-of-scope repositories, deterministic planning, and invalid state transitions.
+- `.github/workflows/kernel-tests.yml`: Python 3.12 compile and unit-test workflow for relevant pull-request and feature-branch changes.
+- `docs/THREAT-MODEL.md`: initial threat/control matrix and trust-boundary statement.
+
+**Implemented:** pure local policy primitives and test harness.  
+**Not implemented:** trusted webhook authentication, persistent task ledger, concurrent replay protection, GitHub write adapter, repository fan-out, GitLab, Blogger, Telegram, or production runtime.
+
+The Actor object is trusted input only after a future adapter verifies the source event. This library must never be treated as proof of identity by itself. `/drdk run` remains disabled. Merge and publication remain owner-controlled.
