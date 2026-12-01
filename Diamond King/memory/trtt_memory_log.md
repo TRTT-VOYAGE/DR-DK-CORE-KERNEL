@@ -27,3 +27,15 @@
 - Latest checked PR #1: OPEN, merged=false; head SHA `31722c4e41c49f8878c64c7ed4e69dea1e036288`; changed files 4; additions 287; deletions 2.
 - Latest API snapshot reported `mergeable=false`; mergeability is therefore NOT VERIFIED as ready to merge. Recheck GitHub checks/diff before owner merge.
 - All four branch files were fetched again; README, blueprint, memory log, and HTML decision page were present. Automated tests remain NOT TESTED.
+
+
+## 2026-12-01 — First executable Core Kernel foundation
+- Trigger: Owner asked Diamond King to make the Core Kernel stand up at least 1%.
+- Inspection: Verified canonical repository `TRTT-VOYAGE/DR-DK-CORE-KERNEL`, public, default branch `main`, owner ID 112194363, write permission available. Existing PR #1 was OPEN and unmerged on `feature/dr-dk-core-kernel-blueprint-20261201`; work continued on that same PR branch to avoid a duplicate PR.
+- Implemented: `kernel/core.py` pure Python primitives for strict `/drdk plan` and `/drdk status` parsing, disabled `/drdk run`, numeric GitHub actor-ID authorization, explicit repository allowlist checks, deterministic no-side-effect plans/idempotency keys, and guarded task-state transitions.
+- Added: `kernel/__init__.py`, `tests/test_core.py`, `.github/workflows/kernel-tests.yml`, and `docs/THREAT-MODEL.md`.
+- Updated: `README.md` and `docs/CORE-KERNEL-BLUEPRINT.md` to distinguish implemented code from future adapter/runtime work.
+- Branch: `feature/dr-dk-core-kernel-blueprint-20261201`; PR: https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL/pull/1.
+- Safety: no main-branch write, no merge, no webhook or external provider action, no secret values, no production deployment. Actor facts remain trusted input that a future GitHub adapter must verify. Durable ledger, replay protection, cross-repository execution, GitLab, Blogger, and Telegram remain NOT IMPLEMENTED.
+- Verification: GitHub write responses confirmed for implementation files. Read-back and Actions result are pending at time of this entry.
+- Status: implementation created; automated test result NOT VERIFIED until workflow run is inspected.
