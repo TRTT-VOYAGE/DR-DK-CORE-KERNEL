@@ -37,6 +37,16 @@
     <p>Latest checked PR #1 remains OPEN and unmerged. Head SHA: <code>31722c4e41c49f8878c64c7ed4e69dea1e036288</code>.</p>
     <p>GitHub returned <strong>mergeable=false</strong> in the latest snapshot; recheck before merge. Automated tests remain NOT TESTED.</p>
   </article>
+
+  <article>
+    <h2>2026-12-01 — First executable Core Kernel foundation</h2>
+    <p><strong>Trigger:</strong> Owner requested tangible implementation so the project stands at least 1%.</p>
+    <p><strong>Implemented:</strong> Pure Python command parser, numeric actor-ID policy check, explicit repository allowlist, deterministic dry-run planner/idempotency key, task-state transition guard, unit tests, GitHub Actions test workflow, and initial threat model.</p>
+    <p><strong>Files:</strong> <code>kernel/core.py</code>, <code>kernel/__init__.py</code>, <code>tests/test_core.py</code>, <code>.github/workflows/kernel-tests.yml</code>, <code>docs/THREAT-MODEL.md</code>, README, and blueprint.</p>
+    <p><strong>Safety:</strong> <code>/drdk run</code> disabled. No webhook authentication, persistent ledger, provider adapter, cross-repository execution, merge, publish, or production runtime.</p>
+    <p><strong>PR:</strong> <a href="https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL/pull/1">PR #1</a> — same feature branch; owner merge required.</p>
+    <p class="status">Implementation files created. Automated test workflow and full read-back: pending verification.</p>
+  </article>
 </main>
 </body>
 </html>
