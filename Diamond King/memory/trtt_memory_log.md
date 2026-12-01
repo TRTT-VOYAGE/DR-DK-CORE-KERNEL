@@ -12,3 +12,12 @@
 - Commit evidence: README commit `5d1f112d4d5ddbaa7c2bef7fd829d5f8c7cb3a66`; blueprint commit `3c7f7906ce10bfd0125629c9b775f1663fd6021c`.
 - PR: pending creation at time of this log entry.
 - Verification: repository metadata, branch creation, and write responses confirmed; full read-back and PR status pending.
+
+## 2026-12-01 — PR creation and verification addendum
+- PR created: https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL/pull/1
+- PR state: OPEN; merged=false; head branch `feature/dr-dk-core-kernel-blueprint-20261201`; head SHA `0accf01518556a0064216afa39e09931daaca515`.
+- PR changed files: 4; additions: 271; deletions: 2.
+- Read-back: all four files were fetched from the feature branch after writes; content and expected markers confirmed.
+- Merge: not performed; owner review remains required.
+- Automated tests: NOT TESTED (documentation-only change).
+- PR mergeability: latest PR read returned mergeable=true; this is a GitHub snapshot and may change if base/branch checks change.
