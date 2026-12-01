@@ -21,3 +21,9 @@
 - Merge: not performed; owner review remains required.
 - Automated tests: NOT TESTED (documentation-only change).
 - PR mergeability: latest PR read returned mergeable=true; this is a GitHub snapshot and may change if base/branch checks change.
+
+## 2026-12-01 — Final PR snapshot correction
+- A later append-only memory commit updated the PR head after the earlier addendum; the earlier head SHA/mergeability values are historical snapshots, not current values.
+- Latest checked PR #1: OPEN, merged=false; head SHA `31722c4e41c49f8878c64c7ed4e69dea1e036288`; changed files 4; additions 287; deletions 2.
+- Latest API snapshot reported `mergeable=false`; mergeability is therefore NOT VERIFIED as ready to merge. Recheck GitHub checks/diff before owner merge.
+- All four branch files were fetched again; README, blueprint, memory log, and HTML decision page were present. Automated tests remain NOT TESTED.
