@@ -50,6 +50,9 @@ class PolicyTests(unittest.TestCase):
     def test_wrong_actor_id_rejected(self):
         self.assertFalse(authorize_actor(Actor("github", "999", "TRTT-VOYAGE"), POLICY).allowed)
 
+    def test_owner_id_with_mismatched_login_rejected(self):
+        self.assertFalse(authorize_actor(Actor("github", "112194363", "impostor"), POLICY).allowed)
+
     def test_wrong_provider_rejected(self):
         self.assertFalse(authorize_actor(Actor("gitlab", "112194363", "TRTT-VOYAGE"), POLICY).allowed)
 
