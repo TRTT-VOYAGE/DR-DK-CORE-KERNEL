@@ -39,3 +39,11 @@
 - Safety: no main-branch write, no merge, no webhook or external provider action, no secret values, no production deployment. Actor facts remain trusted input that a future GitHub adapter must verify. Durable ledger, replay protection, cross-repository execution, GitLab, Blogger, and Telegram remain NOT IMPLEMENTED.
 - Verification: GitHub write responses confirmed for implementation files. Read-back and Actions result are pending at time of this entry.
 - Status: implementation created; automated test result NOT VERIFIED until workflow run is inspected.
+
+
+## 2026-12-01 — Implementation verification addendum
+- Read-back: all nine PR paths were fetched from `feature/dr-dk-core-kernel-blueprint-20261201`: README, blueprint, kernel package/core, tests, Actions workflow, threat model, memory log, and HTML decision page.
+- Unit tests: local isolated Python run PASS — 16 tests, 0 failures. Covered strict parser behavior, disabled run command, malformed/duplicate targets, owner actor ID, mismatched login, unsupported provider, allowlist rejection, deterministic dry-run plan, and state transitions.
+- GitHub Actions: workflow file is present and read back, but no PR-triggered workflow run was returned by the available run lookup. CI status is NOT VERIFIED; local unit-test PASS is not represented as GitHub Actions PASS.
+- PR #1: OPEN, merged=false; latest observed head after code/test changes must be rechecked before review. No merge performed.
+- Production/end-to-end automation: NOT VERIFIED. No webhook adapter, durable ledger, provider write adapter, or cross-repository runtime exists.
