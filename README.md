@@ -5,7 +5,7 @@
 
 ## Mission
 
-Turn an authenticated, explicit owner command into a deterministic, policy-checked task plan. Prevent spoofed identity, unauthorized scope, duplicate planning, unsafe execution, and false completion claims.
+Turn an explicit owner command, already authenticated by a trusted adapter, into a deterministic, policy-checked task plan. Prevent spoofed identity, unauthorized scope, duplicate planning, unsafe execution, and false completion claims.
 
 ## Current implementation
 
